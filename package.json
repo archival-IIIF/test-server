@@ -11,7 +11,7 @@
     "file-icon-vectors": "github:dmhendricks/file-icon-vectors",
     "filesize": "^11.0.34",
     "image-size": "^2.1.0",
-    "koa": "^3.3.0",
+    "koa": "^3.3.1",
     "koa-bodyparser": "^4.4.1",
     "koa-static-server": "^1.5.2",
     "mime-types": "^3.0.2",
